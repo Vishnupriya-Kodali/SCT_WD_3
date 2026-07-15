@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>QuizNova | Interactive Quiz</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Welcome Screen -->
+
+        <div class="welcome-screen" id="welcomeScreen">
+
+            <h1>🧠 QuizNova</h1>
+
+            <p class="subtitle">
+                Challenge Your Knowledge
+            </p>
+
+            <button id="startBtn">
+                🚀 Start Quiz
+            </button>
+
+        </div>
+
+
+        <!-- Quiz Screen -->
+
+        <div class="quiz-screen hidden"
+             id="quizScreen">
+
+            <div class="quiz-header">
+
+    <div>
+        <h2>📝 Interactive Quiz</h2>
+
+        <p id="questionCounter">
+            Question 1 of 5
+        </p>
+    </div>
+
+
+    <p id="timer">
+        ⏱️ Time: 30s
+    </p>
+
+</div>
+
+
+            <!-- Progress Bar -->
+
+            <div class="progress">
+
+                <div class="progress-bar"
+                     id="progressBar"></div>
+
+            </div>
+
+
+            <!-- Question -->
+
+            <div class="question-box">
+
+                <h3 id="question">
+
+                    Question goes here
+
+                </h3>
+
+            </div>
+
+
+            <!-- Options -->
+
+            <div id="options"
+                 class="options">
+
+            </div>
+
+
+            <!-- Navigation -->
+
+            <div class="navigation">
+
+                <button id="prevBtn">
+
+                    ⬅ Previous
+
+                </button>
+
+                <button id="nextBtn">
+
+                    Next ➜
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Result Screen -->
+
+        <div class="result-screen hidden"
+             id="resultScreen">
+
+            <h1>🎉 Quiz Completed!</h1>
+
+            <h2 id="score">
+
+            
+
+            </h2>
+
+            <p id="message">
+
+                Excellent!
+
+            </p>
+
+            <button id="restartBtn">
+
+                🔄 Play Again
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

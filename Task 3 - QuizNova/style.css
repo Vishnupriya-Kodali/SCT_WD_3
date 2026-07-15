@@ -1,0 +1,805 @@
+/* ===================================
+   GOOGLE FONT
+=================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+/* ===================================
+   RESET
+=================================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+
+}
+
+
+/* ===================================
+   BODY
+=================================== */
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:25px;
+
+    background:
+    linear-gradient(135deg,#07142d,#102f5f,#0d1b3d);
+
+    overflow-x:hidden;
+
+}
+
+
+/* ===================================
+   MAIN CONTAINER
+=================================== */
+
+.container{
+
+    width:100%;
+    max-width:760px;
+
+}
+
+
+/* ===================================
+   CARD
+=================================== */
+
+.welcome-screen,
+.quiz-screen,
+.result-screen{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:25px;
+
+    padding:45px;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.35);
+
+    color:white;
+
+    transition:.4s;
+    
+}
+
+
+/* ===================================
+   HIDDEN SCREEN
+=================================== */
+
+.hidden{
+
+    display:none;
+
+}
+/* ===================================
+   WELCOME SCREEN
+=================================== */
+
+.welcome-screen{
+
+    text-align:center;
+
+}
+
+
+.welcome-screen h1{
+
+    font-size:3rem;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+    text-shadow:0 0 20px rgba(0,212,255,.25);
+
+}
+
+
+.subtitle{
+
+    color:rgba(255,255,255,.75);
+
+    font-size:18px;
+
+    margin-bottom:40px;
+
+    letter-spacing:1px;
+
+}
+
+
+/* ===================================
+   BUTTONS
+=================================== */
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    border-radius:18px;
+
+    padding:15px 28px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+
+button:hover{
+
+    filter:brightness(1.08);
+
+}
+
+
+#startBtn{
+
+
+    display:inline-block;
+
+    padding:14px 32px;
+
+    margin:13px auto 0;
+
+    align-self:center;
+
+    background:rgba(255,255,255,0.08);
+
+    color:#ffffff;
+
+    border:1px solid rgba(0,212,255,0.35);
+
+    border-radius:14px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+
+}
+    
+#startBtn:hover{
+
+    background:rgba(0,212,255,.12);
+
+    border-color:#00d4ff;
+
+    box-shadow:0 0 20px rgba(0,212,255,.25);
+
+}
+/* ==========================
+   OPTIONS
+========================== */
+
+.options{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    margin:30px 0;
+
+}
+
+.option-btn{
+
+    width:100%;
+
+    text-align:left;
+
+    padding:18px 22px;
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:15px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.option-btn:hover{
+
+    background:rgba(0,212,255,.12);
+
+    border-color:#00d4ff;
+
+}
+/* ==========================
+   SELECTED OPTION
+========================== */
+
+.option-btn.selected{
+
+    background:rgba(0,212,255,.18);
+
+    border:2px solid #00d4ff;
+
+    color:white;
+
+    box-shadow:0 0 15px rgba(0,212,255,.25);
+
+}
+.result-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+    padding: 50px 60px;
+    gap: 18px;
+
+    min-height: 300px;
+}
+
+
+.result-container h1 {
+    font-size: 42px;
+    margin: 0;
+}
+
+
+.result-container h2 {
+    font-size: 32px;
+    margin: 0;
+}
+
+
+.result-container p {
+    font-size: 20px;
+    margin: 0;
+}
+
+
+.play-again-btn {
+
+    margin-top: 15px;
+
+    padding: 14px 32px;
+
+    border: none;
+    border-radius: 14px;
+
+    background: linear-gradient(
+        135deg,
+        #6366f1,
+        #8b5cf6
+    );
+
+    color: white;
+
+    font-size: 18px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+
+.play-again-btn:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+    0 10px 25px rgba(99,102,241,0.35);
+}
+/* ================================
+   RESULT SCREEN TEXT
+================================ */
+
+.result-screen h1 {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+#score {
+    color: white;
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+#message {
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+#restartBtn {
+    color: white;
+}
+.result-screen {
+    text-align: center;
+}
+#restartBtn {
+
+    display:inline-block;
+
+    padding:14px 32px;
+
+    margin:13px auto 0;
+
+    background:rgba(255,255,255,0.08);
+
+    color:#ffffff;
+
+    border:1px solid rgba(0,212,255,0.35);
+
+    border-radius:14px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+
+}
+
+
+#restartBtn:hover {
+
+    background:rgba(0,212,255,.12);
+
+    border-color:#00d4ff;
+
+    box-shadow:0 0 20px rgba(0,212,255,.25);
+
+}
+/* Quiz spacing */
+
+.quiz-screen h1 {
+    margin-bottom: 15px;
+}
+
+.quiz-screen h2 {
+    margin-bottom: 25px;
+}
+
+.quiz-screen p {
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+/* ================================
+   PROGRESS BAR
+================================ */
+
+.progress {
+
+    width:100%;
+
+    height:8px;
+
+    background:rgba(255,255,255,0.15);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin:20px 0 30px;
+
+}
+
+
+.progress-bar {
+
+    height:100%;
+
+    width:20%;
+
+    background:#00d4ff;
+
+    border-radius:20px;
+
+    transition:.4s ease;
+
+}
+/* ================================
+   QUIZ PROGRESS BAR
+================================ */
+
+.progress {
+
+    width:100%;
+
+    height:8px;
+
+    background:rgba(255,255,255,0.15);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin:20px 0 30px;
+
+}
+
+.progress-bar {
+
+    height:100%;
+
+    background:#00d4ff;
+
+    border-radius:20px;
+
+    transition:0.4s ease;
+
+    box-shadow:0 0 12px rgba(0,212,255,.6);
+
+}
+/* ================================
+   QUESTION TRANSITION
+================================ */
+
+#question,
+#options {
+
+    animation: questionFade 0.4s ease;
+
+}
+
+
+@keyframes questionFade {
+
+    from {
+
+        opacity:0;
+
+        transform:translateY(15px);
+
+    }
+
+    to {
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+/* ================================
+   RESULT SCREEN ANIMATION
+================================ */
+
+.result-screen {
+
+    animation: resultAppear 0.5s ease;
+
+}
+
+
+@keyframes resultAppear {
+
+    from {
+
+        opacity:0;
+
+        transform:scale(0.9) translateY(20px);
+
+    }
+
+    to {
+
+        opacity:1;
+
+        transform:scale(1) translateY(0);
+
+    }
+
+}
+/* ================================
+   RESULT HIGHLIGHT EFFECT
+================================ */
+
+#score {
+
+    animation: scorePop 0.6s ease;
+
+}
+
+
+#message {
+
+    animation: messagePop 0.8s ease;
+
+}
+
+
+@keyframes scorePop {
+
+    from {
+
+        opacity:0;
+
+        transform:scale(0.7);
+
+    }
+
+    to {
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+@keyframes messagePop {
+
+    from {
+
+        opacity:0;
+
+        transform:translateY(15px);
+
+    }
+
+    to {
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+/* ================================
+   OPTION BUTTON ANIMATION
+================================ */
+
+.option-btn {
+
+    transition:0.3s ease;
+
+}
+
+
+.option-btn:hover {
+
+    transform:translateX(6px);
+
+}
+
+
+.option-btn.selected {
+
+    transform:scale(1.03);
+
+}
+/* ================================
+   RESULT CELEBRATION EFFECT
+================================ */
+
+.result-screen h1 {
+
+    animation: celebrate 0.8s ease;
+
+}
+
+
+@keyframes celebrate {
+
+    0% {
+
+        transform:scale(0.8);
+
+        opacity:0;
+
+    }
+
+    60% {
+
+        transform:scale(1.1);
+
+    }
+
+    100% {
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+.option-btn.correct {
+
+    background:rgba(34,197,94,0.25);
+
+    border:2px solid #22c55e;
+
+}
+
+
+.option-btn.wrong {
+
+    background:rgba(239,68,68,0.25);
+
+    border:2px solid #ef4444;
+
+}
+/* ================================
+   RESTART ANIMATION
+================================ */
+
+.result-screen.hide-animation {
+
+    animation: resultExit 0.4s ease forwards;
+
+}
+
+
+.welcome-screen.show-animation {
+
+    animation: welcomeEnter 0.5s ease;
+
+}
+
+
+@keyframes resultExit {
+
+    from {
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+    to {
+
+        opacity:0;
+
+        transform:scale(0.9);
+
+    }
+
+}
+
+
+@keyframes welcomeEnter {
+
+    from {
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to {
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+.result-screen.hide-animation {
+
+    animation: resultExit 0.4s ease forwards;
+
+}
+
+
+.welcome-screen.show-animation {
+
+    animation: welcomeEnter 0.5s ease;
+
+}
+/* ================================
+   QUIZ HEADER TIMER ALIGNMENT
+================================ */
+
+.quiz-header {
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+#timer {
+
+    background:rgba(0,212,255,0.15);
+
+    border:1px solid rgba(0,212,255,0.35);
+
+    padding:8px 15px;
+
+    border-radius:15px;
+
+    font-weight:600;
+
+}
+/* ================================
+   TIMER WARNING
+================================ */
+
+#timer.warning {
+
+    color:#ff4d4d;
+
+    border-color:#ff4d4d;
+
+    background:rgba(255,77,77,0.15);
+
+    animation:timerPulse 0.8s infinite;
+
+}
+
+
+@keyframes timerPulse {
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+.option-btn:disabled {
+
+    opacity:0.6;
+
+    cursor:not-allowed;
+
+}
